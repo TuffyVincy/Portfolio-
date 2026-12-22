@@ -488,7 +488,7 @@ class GitSyncEngine {
     // Filter by Search Query
     if (this.searchQuery.trim() !== '') {
       const query = this.searchQuery.toLowerCase();
-      filtered = filtered.filter(p => 
+      filtered = filtered.filter(p =>
         p.name.toLowerCase().includes(query) ||
         p.description.toLowerCase().includes(query) ||
         (p.language && p.language.toLowerCase().includes(query)) ||
